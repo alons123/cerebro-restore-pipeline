@@ -1,0 +1,151 @@
+[
+  {
+    "mission_id": "M001",
+    "hero_ids": [
+      1,
+      2,
+      6
+    ],
+    "location": "New York",
+    "timestamp": "2024-01-15T14:30:00+00:00",
+    "outcome": "Success",
+    "damage_report": {
+      "structural_damage": 5000,
+      "civilian_casualties": 0,
+      "estimated_cost": 2500000
+    }
+  },
+  {
+    "mission_id": "M002",
+    "hero_ids": [
+      4,
+      5
+    ],
+    "location": "Tokyo",
+    "timestamp": "2024-01-20T09:15:00+09:00",
+    "outcome": "Partial Success",
+    "damage_report": {
+      "structural_damage": 15000,
+      "civilian_casualties": 2,
+      "estimated_cost": 8500000
+    }
+  },
+  {
+    "mission_id": "M003",
+    "hero_ids": [
+      3,
+      7
+    ],
+    "location": "Berlin",
+    "timestamp": "2024-02-01T18:45:00-05:00",
+    "outcome": "Success",
+    "damage_report": {
+      "structural_damage": 1200,
+      "civilian_casualties": 0,
+      "estimated_cost": 500000
+    }
+  },
+  {
+    "mission_id": "M004",
+    "hero_ids": [
+      1,
+      3,
+      5
+    ],
+    "location": "London",
+    "timestamp": "2024-02-10T11:00:00+00:00",
+    "outcome": "Success"
+  },
+  {
+    "mission_id": "M005",
+    "hero_ids": [
+      2,
+      4,
+      6
+    ],
+    "location": "Lagos",
+    "timestamp": "2024-02-15T16:30:00+01:00",
+    "outcome": "Failed",
+    "damage_report": {
+      "structural_damage": 25000,
+      "civilian_casualties": 12,
+      "estimated_cost": 15000000
+    }
+  },
+  {
+    "mission_id": "M006",
+    "hero_ids": [
+      8
+    ],
+    "location": "Seoul",
+    "timestamp": "2024-03-01T20:00:00+09:00",
+    "outcome": "Success",
+    "damage_report": {
+      "structural_damage": 3000,
+      "civilian_casualties": 0,
+      "estimated_cost": 1200000
+    }
+  },
+  {
+    "mission_id": "M007",
+    "hero_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "location": "New York",
+    "timestamp": "2024-03-15T10:00:00-04:00",
+    "damage_report": {
+      "structural_damage": 18000,
+      "civilian_casualties": 5,
+      "estimated_cost": 12000000
+    }
+  },
+  {
+    "mission_id": "M008",
+    "hero_ids": [
+      5,
+      8
+    ],
+    "location": "Mumbai",
+    "timestamp": "2024-03-20T13:30:00+05:30",
+    "outcome": "Success",
+    "damage_report": {
+      "structural_damage": 2500,
+      "civilian_casualties": 0,
+      "estimated_cost": 800000
+    }
+  },
+  {
+    "mission_id": "M009",
+    "hero_ids": [
+      4
+    ],
+    "location": "New York",
+    "timestamp": "2024-04-01T15:00:00+00:00",
+    "outcome": "Success",
+    "damage_report": {
+      "structural_damage": 22000,
+      "civilian_casualties": 3,
+      "estimated_cost": 13500000
+    }
+  },
+  {
+    "mission_id": "M010",
+    "hero_ids": [
+      1,
+      7
+    ],
+    "location": "Tokyo",
+    "timestamp": "2024-04-10T08:00:00+09:00",
+    "outcome": "Success",
+    "damage_report": {
+      "structural_damage": 800,
+      "civilian_casualties": 0,
+      "estimated_cost": 300000
+    }
+  }
+]
